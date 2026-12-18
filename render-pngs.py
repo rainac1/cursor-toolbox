@@ -34,6 +34,8 @@ import os, sys, tempfile, shutil
 
 if not os.path.exists('pngs/24'):
 	os.makedirs('pngs/24')
+if not os.path.exists('pngs/28'):
+	os.makedirs('pngs/28')
 if not os.path.exists('pngs/32'):
 	os.makedirs('pngs/32')
 if not os.path.exists('pngs/48'):
@@ -70,8 +72,9 @@ class SVGRect:
 		if rc > 0:
 			fatalError('ABORTING: Inkscape failed to render the slice.')
 
-# Not only render 24x4 PNGs, but also 32x32 and 48x48
+# Not only render 24x24 PNGs, but also 28x28, 32x32 and 48x48
 
+		rc = os.system('inkscape --export-type=png -w 28 -h 28 --export-id="%s" --export-filename="pngs/28/%s" "%s"' % (self.name, sliceFName, svgFName))
 		rc = os.system('inkscape --export-type=png -w 32 -h 32 --export-id="%s" --export-filename="pngs/32/%s" "%s"' % (self.name, sliceFName, svgFName))
 		rc = os.system('inkscape --export-type=png -w 48 -h 48 --export-id="%s" --export-filename="pngs/48/%s" "%s"' % (self.name, sliceFName, svgFName))
 

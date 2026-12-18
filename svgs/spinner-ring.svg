@@ -393,18 +393,17 @@
      transform="translate(0,-420)">
     <g
        id="g4717">
-      <path
-         d="m 23.5,493.5 3,-2 -9,-9 0,16 3.5,-3.5 z"
-         id="use5649-2-4"
-         inkscape:connector-curvature="0"
-         sodipodi:nodetypes="cccccc"
-         inkscape:tile-x0="17"
-         inkscape:tile-y0="421.29329"
-         style="fill:#fff;stroke:#000"
-         inkscape:tile-cx="23"
-         inkscape:tile-cy="431.175"
-         inkscape:tile-w="12.707107"
-         inkscape:tile-h="19.20046" />
+      <g
+         id="use5649-2-4">
+        <path
+           id="use5649-2-4_stroke"
+           style="fill:none;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round"
+           d="M 22.8308,492.4842 Q 23.0023,492.3813 23.1687,492.2704 L 25.1633,490.9407 Q 25.3297,490.8297 25.1883,490.6883 L 18.1768,483.6768 Q 18.0000,483.5000 18.0000,483.7500 L 18.0000,496.0615 Q 18.0000,496.3615 18.2121,496.1494 L 20.3055,494.0560 Q 20.4470,493.9146 20.6185,493.8117 Z" />
+        <path
+           id="use5649-2-4_fill"
+           style="fill:#ffffff;stroke:none"
+           d="M 22.8308,492.4842 Q 23.0023,492.3813 23.1687,492.2704 L 25.1633,490.9407 Q 25.3297,490.8297 25.1883,490.6883 L 18.1768,483.6768 Q 18.0000,483.5000 18.0000,483.7500 L 18.0000,496.0615 Q 18.0000,496.3615 18.2121,496.1494 L 20.3055,494.0560 Q 20.4470,493.9146 20.6185,493.8117 Z" />
+      </g>
       <g
          id="g4519"
          inkscape:tile-cx="26.5"
